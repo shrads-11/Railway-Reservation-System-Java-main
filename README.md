@@ -185,7 +185,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 **Shraddha Dhakane**
 
-- GitHub: [@Chalke-Aayush-15](https://github.com/Chalke-Aayush-15)
+- GitHub: [@shrads-11(https://github.com/shrads-11)
 
 ---
 
