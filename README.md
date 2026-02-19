@@ -183,7 +183,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Aayush Chalke**
+**Shraddha Dhakane**
 
 - GitHub: [@Chalke-Aayush-15](https://github.com/Chalke-Aayush-15)
 
